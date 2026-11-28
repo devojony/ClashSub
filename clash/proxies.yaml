@@ -290,9 +290,8 @@ proxies:
   name: United States_None_ss_1042
   password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
   port: 28014
-  server: waic.pro.main.sys-metric-report.com
+  server: 143.20.71.68
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: United States_None_ss_1043
   password: AMok40FfaM+Ikwre16psBpVk6JHxsQZw
@@ -339,7 +338,6 @@ proxies:
   port: 19999
   server: 202.50.253.99
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: Italy_None_ss_1050
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -360,13 +358,13 @@ proxies:
   port: 19999
   server: 202.50.253.27
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: Italy_None_ss_1053
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.54
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: United States_Ashburn_ss_1054
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -409,7 +407,6 @@ proxies:
   port: 11471
   server: 109.248.148.141
   type: ss
-  udp: true
 - cipher: chacha20-ietf-poly1305
   name: Poland_Przemet_ss_1061
   password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
@@ -567,180 +564,264 @@ proxies:
   port: 443
   server: 66.163.118.203
   type: trojan
-- name: Hong Kong_Hong Kong_trojan_1088
-  password: '12012'
-  port: 12012
-  server: 47.242.93.89
-  skip-cert-verify: true
-  sni: ali-hk.b-gfw.cfd
-  type: trojan
-- name: Malaysia_Kuala Lumpur_trojan_1089
+- name: Malaysia_Kuala Lumpur_trojan_1088
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: United States_None_trojan_1090
+- name: United States_None_trojan_1089
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
   server: 66.163.127.215
   type: trojan
-- name: United States_None_trojan_1091
+- name: United States_None_trojan_1090
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
   server: 66.163.127.225
   sni: cdn.indyourperfectremotetechjobfromthecomfortofhome.com
   type: trojan
 - cipher: aes-256-gcm
-  name: Italy_None_ss_1092
+  name: Italy_None_ss_1091
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.18
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: None_None_ss_1093
-  password: 104243d8a410f4e54013b7fdb57c4b688d929c7b5b89e86b
-  plugin: v2ray-plugin
-  plugin-opts:
-    host: estonia.astroapps.io
-    mode: websocket
-    path: /fd3f56f3dc9f5ceca7e57ecd
-    tls: true
+- name: None_None_trojan_1092
+  network: ws
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   port: 443
-  server: estonia.astroapps.io
-  type: ss
+  server: 34651e.cf.877774.xyz
+  skip-cert-verify: true
+  sni: 44-ml-1.ccc4vortex.top
+  type: trojan
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: None_None_ss_1094
-  password: 806a291d6fa98489025802ae1285df63811ed499011dcf35
-  plugin: v2ray-plugin
-  plugin-opts:
-    host: india.astroapps.io
-    mode: websocket
-    mux: false
-    path: /d282ea66de9394f68a3e792e
-    tls: true
+  ws-opts:
+    headers:
+      Host: 44-ml-1.ccc4vortex.top
+    path: /images
+- alterId: 0
+  cipher: auto
+  name: Hong Kong_Hong Kong_vmess_1093
+  network: ws
+  port: 16648
+  server: fctwi.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
+  ws-opts:
+    headers:
+      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
+    path: /
+- name: United States_None_trojan_1094
+  network: ws
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   port: 443
-  server: india.astroapps.io
-  type: ss
+  server: eukhost.com
+  skip-cert-verify: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
   udp: true
-- alterId: 1
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- alterId: 0
   cipher: auto
-  name: Japan_Tokyo_vmess_1095
-  port: 11777
-  server: lkqf7pi-g05.jp02-e3-vm0.entry.fr0528.art
+  name: Hong Kong_Hong Kong_vmess_1095
+  network: ws
+  port: 44867
+  server: 47.244.120.197
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-- alterId: 1
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  ws-opts:
+    headers:
+      Host: 47.244.120.197
+    path: /arki
+- name: None_None_trojan_1096
+  network: ws
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  port: 443
+  server: 56e1f.cloudflare.182682.xyz
+  skip-cert-verify: true
+  sni: hkk-1-8hhh.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-1-8hhh.ccc3cosmo.top
+    path: /images
+- alterId: 0
   cipher: auto
-  name: Japan_Tokyo_vmess_1096
-  port: 46486
-  server: liqzf4z-g05.jp05-h6-vm0.entry.fr0528.art
+  name: Hong Kong_Hong Kong_vmess_1097
+  network: ws
+  port: 36703
+  server: 47.244.120.197
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-- alterId: 1
-  cipher: auto
-  name: United States_None_vmess_1097
-  port: 21585
-  server: 2kgw7p9-g05.jp03-j7-vm0.entry.fr0528.art
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  ws-opts:
+    path: /arki
+- name: Hong Kong_Hong Kong_trojan_1098
+  password: '12012'
+  port: 12012
+  server: 47.242.93.89
   skip-cert-verify: true
-  tls: true
-  type: vmess
+  sni: ali-hk.b-gfw.cfd
+  type: trojan
   udp: true
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-- alterId: 1
-  cipher: auto
-  name: Japan_Tokyo_vmess_1098
-  port: 448
-  server: l32fw4z-g05.jp04-1d-vm0.entry.fr0528.art
+- name: None_None_trojan_1099
+  network: ws
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  port: 443
+  server: 3456f1.cloudflare.182682.xyz
   skip-cert-verify: true
-  tls: false
-  type: vmess
+  sni: 44-ml-1.ccc4vortex.top
+  type: trojan
   udp: true
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-- alterId: 1
-  cipher: auto
-  name: Japan_Tokyo_vmess_1099
-  port: 28787
-  server: 2k2ff4t-g05.jp07-sh-vm0.entry.fr0528.art
+  ws-opts:
+    headers:
+      Host: 44-ml-1.ccc4vortex.top
+    path: /images
+- name: Canada_Ottawa_trojan_10100
+  network: ws
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  port: 443
+  server: 23.227.38.61
   skip-cert-verify: true
-  tls: false
-  type: vmess
+  sni: 44-ml-1.ccc4vortex.top
+  type: trojan
   udp: true
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-- alterId: 1
-  cipher: auto
-  name: Japan_Tokyo_vmess_10100
-  port: 21585
-  server: 932zfpi-g05.jp01-nn-vm0.entry.fr0528.art
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-- alterId: 1
-  cipher: auto
-  name: Japan_Tokyo_vmess_10101
-  port: 28787
-  server: l3gzwx9-g05.jp06-jz-vm0.entry.fr0528.art
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
+  ws-opts:
+    headers:
+      Host: 44-ml-1.ccc4vortex.top
+    path: /images
 - cipher: chacha20-ietf-poly1305
-  name: South Korea_Incheon_ss_10102
+  name: Singapore_Singapore_ss_10101
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 8443
-  server: 3.35.174.64
+  server: 13.229.109.49
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: France_None_ss_1122
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 57.129.83.85
-  type: ss
-- cipher: aes-256-gcm
-  name: Czechia_None_ss_1124
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.139.242
-  type: ss
-- cipher: aes-256-gcm
-  name: Singapore_None_ss_1173
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.235.182.183
-  type: ss
-- cipher: aes-256-gcm
-  name: Singapore_None_ss_1174
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.235.164.133
-  type: ss
-- name: United States_Santa Clara_trojan_1192
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+- name: Taiwan_Nantou City_trojan_10102
+  network: ws
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   port: 443
-  server: 167.88.61.52
-  sni: courses.browseseniorrolesandenhanceyourcareertoday.com
+  server: t2w2t2w2.bpca2026.top
+  skip-cert-verify: true
+  sni: t2w2t2w2.bpca2026.top
   type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: t2w2t2w2.bpca2026.top
+    path: /images
+- name: None_None_trojan_10103
+  network: ws
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  port: 443
+  server: 44tgt5.cloudflare.182682.xyz
+  skip-cert-verify: true
+  sni: uuu-3-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-3-8uuu.ccc3cosmo.top
+    path: /images
+- alterId: 0
+  cipher: auto
+  name: The Netherlands_Amsterdam_vmess_10104
+  network: ws
+  port: 8443
+  server: 188.114.99.137
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: Hong Kong_Hong Kong_vmess_1192
+  network: ws
+  port: 16618
+  server: fctwi.xiaoyan.io
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
+  ws-opts:
+    headers:
+      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
+    path: /
+  xudp: true
 - name: United States_None_trojan_1193
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 170.101.101.131
+  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
+  port: 20123
+  server: sclass-01.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
   type: trojan
-- name: United States_Miami_trojan_1194
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: Iran_None_vmess_1194
+  port: 2080
+  server: Ir.wbzo.ir
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+- alterId: 0
+  cipher: auto
+  name: United States_Ashburn_vmess_1196
+  network: ws
   port: 443
-  server: 169.197.140.245
-  type: trojan
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
+- cipher: chacha20-ietf-poly1305
+  name: Iran_None_ss_1197
+  password: pmZmPZcbrauTSbfdc6-RLIaR_F7bW3H1
+  port: 2060
+  server: Ir.wbzo.ir
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: South Korea_Incheon_ss_1198
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 54.180.146.22
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: Singapore_Singapore_ss_1199
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 13.212.90.94
+  type: ss
+  udp: true
 - name: 荷兰 - 阿姆斯特丹 - 1
   server: 109.104.153.43
   type: ssr
@@ -766,6 +847,14 @@ proxies:
   ws-opts:
     path: /
   delay: 521
+- name: 中国 - 香港 - 1
+  server: waic.pro.main.sys-metric-report.com
+  port: 28014
+  type: ss
+  country: 🇺🇸 US
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+  cipher: chacha20-ietf-poly1305
+  delay: 262
 - name: undefined - undefined - 1
   server: ja304.magiclampcloud.cn
   type: trojan
